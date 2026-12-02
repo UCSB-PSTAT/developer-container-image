@@ -6,7 +6,7 @@ USER root
 
 # Install Infisical Repo
 
-RUN curl -1sLf 'https://dl.cloudsmith.io/public/infisical/infisical-cli/setup.deb.sh' | sudo -E bash
+RUN curl -1sLf 'https://artifacts-cli.infisical.com/setup.deb.sh' | sudo -E bash
 
 # Update and install CLI/tools
 
